@@ -1,0 +1,10 @@
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\bin\Debug\TinyScanner.exe.config
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\bin\Debug\TinyScanner.exe
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\bin\Debug\TinyScanner.pdb
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.csproj.AssemblyReference.cache
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.Form1.resources
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.Properties.Resources.resources
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.csproj.GenerateResource.cache
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.csproj.CoreCompileInputs.cache
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.exe
+D:\تالته ترم تاني\Compiler\TinyScanner\TinyScanner\obj\Debug\TinyScanner.pdb
